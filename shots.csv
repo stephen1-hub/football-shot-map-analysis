@@ -1,0 +1,31 @@
+player,team_home,shot_type,situation,body_part,x,y,xg,minute
+Hugo Ekitiké,True,block,fast-break,right-foot,10.2,48.5,0.35848182439804,90
+Pedro Porro,False,miss,corner,right-foot,13.8,66.5,0.02951218187809,90
+Richarlison,False,goal,assisted,right-foot,10.6,44.5,0.3645715713501,90
+Xavi Simons,False,save,assisted,right-foot,23.2,32.8,0.02130045928061,88
+Dominik Szoboszlai,True,miss,regular,left-foot,21.3,66.7,0.042934916913509,85
+Ryan Gravenberch,True,save,regular,left-foot,13.0,53.2,0.17999292910099,78
+Andrew Robertson,True,block,assisted,head,2.9,39.5,0.10053704679012,78
+Mohamed Salah,True,miss,assisted,left-foot,17.8,62.6,0.063684113323689,77
+Mathys Tel,False,block,assisted,right-foot,19.7,50.5,0.073513276875019,75
+Djed Spence,False,save,assisted,right-foot,15.0,27.8,0.027535021305084,74
+Mohamed Salah,True,miss,fast-break,right-foot,9.8,67.0,0.12278962135315,73
+Mohamed Salah,True,block,assisted,left-foot,13.5,60.1,0.10540702193975,69
+Hugo Ekitiké,True,miss,fast-break,left-foot,9.9,64.6,0.14083825051785,68
+Richarlison,False,save,regular,right-foot,19.1,53.8,0.064535140991211,68
+Dominik Szoboszlai,True,block,assisted,right-foot,29.6,44.0,0.018877934664488,57
+Xavi Simons,False,miss,corner,head,13.5,46.6,0.026903163641691,57
+Xavi Simons,False,block,corner,right-foot,18.4,49.7,0.04609128087759,56
+Richarlison,False,save,assisted,left-foot,12.6,46.0,0.27448323369026,55
+Rio Ngumoha,True,save,assisted,right-foot,20.1,29.3,0.020321894437075,53
+Rio Ngumoha,True,miss,regular,right-foot,9.9,35.8,0.11249672621489,51
+Richarlison,False,save,corner,head,9.8,47.9,0.051376268267632,45
+Richarlison,False,miss,assisted,head,8.0,53.4,0.16767570376396,45
+Cody Gakpo,True,save,assisted,right-foot,14.4,44.7,0.10184092074633,36
+Rio Ngumoha,True,block,assisted,left-foot,12.5,35.6,0.11833872646093,34
+Cody Gakpo,True,block,assisted,right-foot,26.3,40.9,0.022704595699906,26
+Ryan Gravenberch,True,miss,assisted,right-foot,20.9,51.7,0.05792661011219,21
+Dominik Szoboszlai,True,goal,free-kick,right-foot,25.7,35.2,0.041915439069271,18
+Djed Spence,False,block,assisted,right-foot,20.9,31.9,0.017905483022332,16
+Souza,False,save,regular,left-foot,29.4,50.9,0.015992660075426,12
+Cody Gakpo,True,miss,assisted,left-foot,12.5,34.2,0.087654255330563,10
